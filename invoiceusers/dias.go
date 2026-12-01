@@ -6,4 +6,7 @@ package invoiceusers
 type DiasAuth struct {
 	OrgCode      string `json:"org_code"`
 	AutoGenerate bool   `json:"auto_generate"`
+	// IncludeBanks says whether the bank lines are printed next to the RF on the invoice PDF.
+	// nil (missing) means the default, which is to print them.
+	IncludeBanks *bool `json:"include_banks,omitempty"`
 }
