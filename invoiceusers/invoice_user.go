@@ -178,6 +178,8 @@ type User struct {
 	VanTameiakiVehicles        []VanTameiakiVehicle     `json:"van_tameiaki_vehicles"`
 	RestaurantUserPassword     string                   `json:"restaurant_user_password"`
 	MyDataApostoliParastatikon bool                     `json:"my_data_apostoli_parastatikon"`
+	BusinessStartDate          string                   `json:"business_start_date"` // YYYY-MM-DD; empty = unknown
+	BookCategory               string                   `json:"book_category"`       // "simple" | "double"; empty = unknown
 }
 
 type EOPYSymvasi struct {
